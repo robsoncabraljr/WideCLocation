@@ -1,0 +1,143 @@
+* {
+    font-family: "Poppins", sans-serif;
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+
+
+header {
+    margin-top: 47px;
+    margin-left: 42px;
+}
+
+.link-header {
+    font-weight: 400;
+    font-size: 14px;
+    text-align: center;
+    width: 37px;
+    height: 21px;
+    margin-right: 32px;
+    line-height: 21px;
+    letter-spacing: 0.88px;
+    cursor: pointer;
+    color: #17233D;
+}
+
+.btn-header {
+    width: 124px;
+    height: 51px;
+    border-radius: 6px;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 100%;
+    border: 1px solid #4CB538;
+    background: #4CB538;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+.image-logo {
+    margin: 163px 0 0 121px;
+    display: inline-block;
+}
+
+section {
+    display: inline-block;
+    margin: 0 0 100px 85px;
+    width: 493px;
+}
+
+.titulo1 {
+    font-weight: 500;
+    font-size: 62px;
+    line-height: 82px;
+    color: #161A49;
+    letter-spacing: 0.6px;
+    
+}
+
+.paragrafo1 {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 33px;
+    letter-spacing: 0.5px;
+    color: #4B505A;
+    margin: 47px 0 55px 0;
+}
+
+.btn-main {
+    font-weight: 500px;
+    font-size: 18px;
+    line-height: 27px;
+    letter-spacing: 1px;
+    background: transparent;
+    color: #6FBF44;
+    cursor: pointer;
+    border: none;
+}
+
+footer {
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 33px;
+    letter-spacing: 0.5px;
+    text-align: center;
+}
+
+@media screen and (max-width: 900px) {
+
+    .container1 {
+        display: block;
+        width: 100%;
+        height: 50%;
+        padding: 0;
+        margin: 0;
+    }
+
+    .header-main {
+        padding: 10px;
+        margin: 10px;
+        width:35%;
+        height: 50%;
+        position: static;
+        font-size: 14px;
+        line-height: 35px;
+    }
+
+    .image-logo {
+        height: 50%;
+        position: static;
+        max-width: 90%;
+        margin: 0px 0px 20px 10px;
+    }
+
+    .titulo1 {
+        font-size: 36px;
+        line-height: 50px;
+        width: auto;
+        text-align: center;
+    }
+
+    .paragrafo1 {
+        margin: 10px;
+        width: auto;
+        font-size: 20px;
+        line-height: 26px;
+        text-align: center;
+    }
+
+    .btn-main {
+        font-size: 14px;
+        line-height: 20px;
+        margin: 25px 0 0 10px;
+    }
+
+    footer {
+        font-size: 8px;
+        line-height: 20px;
+        text-align: center;
+        margin: 25px 0 0 0;
+        
+    }
+}
